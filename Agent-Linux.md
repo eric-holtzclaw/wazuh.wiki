@@ -22,7 +22,6 @@ yum install wazuh-agent -y
 /var/ossec/bin/manage_agents
 #Choose I to import the key below  
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
 #Add the manager IP  
  vi /var/ossec/etc/ossec.conf
 54.212.193.255
