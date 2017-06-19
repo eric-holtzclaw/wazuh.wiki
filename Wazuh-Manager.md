@@ -5,10 +5,10 @@ systemctl status wazuh-manager
 systemctl restart wazuh-manager  
 
 #API Manager Services  
-systemctl status wazuh-api 
-systemctl restart wazuh-api   
+systemctl status wazuh-api  
+systemctl restart wazuh-api  
 
-# List Agents connected    
+#List Agents connected  
 /var/ossec/bin/agent_control -l  
 
 #Manually Add Agents  
