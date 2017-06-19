@@ -1,4 +1,4 @@
-#Install  and configure the Agent Linux
+# Install and configure the Agent Linux
 #RPM based
 cat /etc/*release
 
