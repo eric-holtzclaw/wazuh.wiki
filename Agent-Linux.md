@@ -1,6 +1,8 @@
 Install  and configure the Agent Linux
+RPM
+cat /etc/*release
 
-	1. Vi /etc/yum.repos.d/wazuh.repo
+	1. (add a repo) vi /etc/yum.repos.d/wazuh.repo
 [wazuh_repo]
 gpgcheck=1
 gpgkey=https://packages.wazuh.com/key/GPG-KEY-WAZUH
@@ -8,7 +10,6 @@ enabled=1
 name=RHEL-$releasever - Wazuh
 baseurl=https://packages.wazuh.com/yum/rhel/$releasever/$basearch
 protect=1
-
 
 	2. yum install wazuh-agent
 
