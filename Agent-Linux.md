@@ -1,5 +1,5 @@
 # Install and configure the Agent Linux
-#RPM based
+#RPM based  
 cat /etc/*release
 
 #Remove Agent check  rpm -qa | grep osse
