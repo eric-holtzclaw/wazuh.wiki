@@ -1,12 +1,12 @@
-# Install  and configure the Agent Linux
-# RPM based
+#Install  and configure the Agent Linux
+#RPM based
 cat /etc/*release
 
 #Remove Agent check  rpm -qa | grep osse
 rpm -e ossec-hids-2.9.0-49.el7.art.x86_64 ossec-hids-server-2.9.0-49.el7.art.x86_64
 
 
-# 1. (add a repo) 
+#add repo
 vi /etc/yum.repos.d/wazuh.repo
 [wazuh_repo]
 gpgcheck=1
