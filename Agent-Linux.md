@@ -17,14 +17,14 @@ baseurl=https://packages.wazuh.com/yum/rhel/$releasever/$basearch
 protect=1
 
 #Install agent  
-yum install wazuh-agent -y
+yum install wazuh-agent -y  
 #Manage and add a Key  
-/var/ossec/bin/manage_agents
+/var/ossec/bin/manage_agents  
 #Choose I to import the key below  
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  
 #Add the manager IP  
- vi /var/ossec/etc/ossec.conf
-54.212.193.255
+vi /var/ossec/etc/ossec.conf  
+54.212.193.255  
 
 #Restart the Agent  
 /var/ossec/bin/ossec-control restart
