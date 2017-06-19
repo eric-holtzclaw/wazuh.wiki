@@ -15,8 +15,7 @@ protect=1
 	3. /var/ossec/bin/manage_agents
 	Choose I to import the key below
 	
-
-MDAxIENlbnRPUzctQWdlbnRzLUhJRFMtT1NTRUMtQWdlbnQgNTQuMjE4LjY3Ljg2IDRhNjY3YWFlNjVhYTczZDhmYmM4YjRkNzZmODc4Y2NmYjBiNWE0OWJjMTM1ZjJkYjJjOTJhNDc2YTRkYWM2OTA=
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 	4. Edit the vi /var/ossec/etc/ossec.conf
 	Add
