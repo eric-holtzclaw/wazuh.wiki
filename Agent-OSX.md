@@ -7,7 +7,7 @@ sudo /Library/Ossec/bin/manage_agents
 #Choose I to import the key below  
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  
 sudo vi /Library/Ossec/etc/ossec.conf  
-<server-ip>54.212.193.255</server-ip>  
+# add manager IP   <server-ip>54.212.193.255</server-ip>  
 
 #Restart the Agent  
 sudo /Library/Ossec/bin/ossec-control restart  
