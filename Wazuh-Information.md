@@ -1,6 +1,6 @@
 Welcome to the wazuh wiki!
 
-**Enabled:**
+**Enabled:**  
 FIM    
 Openscap  
 AWS with Lambda  
