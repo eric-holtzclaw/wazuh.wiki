@@ -1,6 +1,6 @@
 Welcome to the wazuh wiki!
 
-Enabled:  
+**Enabled:** 
 Openscap  
 AWS with Lambda  
 Agents OSX  
