@@ -7,7 +7,7 @@ rpm -e ossec-hids-2.9.0-49.el7.art.x86_64 ossec-hids-server-2.9.0-49.el7.art.x86
 
 
 #add repo  
-vi /etc/yum.repos.d/wazuh.repo
+vi /etc/yum.repos.d/wazuh.repo  
 [wazuh_repo]
 gpgcheck=1
 gpgkey=https://packages.wazuh.com/key/GPG-KEY-WAZUH
