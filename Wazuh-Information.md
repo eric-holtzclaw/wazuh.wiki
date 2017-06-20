@@ -6,4 +6,4 @@ AWS with Lambda
 Agents OSX  
 Agents Linux  
 Syslog Listener  
-#https://documentation.wazuh.com/current/installation-guide/index.html  
+https://documentation.wazuh.com/current/installation-guide/index.html  
