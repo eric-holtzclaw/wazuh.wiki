@@ -22,7 +22,7 @@ openssl req -config openssl.cnf \
 #Verify Root certificate  
 openssl x509 -noout -text -in certs/ca.cert.pem  
 
-# Create the server Key   
+#Create the server Key   
 cd /root/ca  
 openssl genrsa \  
       -out intermediate/private/www.example.com.key.pem 2048  
